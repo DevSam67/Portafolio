@@ -57,5 +57,20 @@ const projects: Project[] = [
   `${BASE_URL}images/globaltrade6.png`,
     ],
   },
+  {
+    id: 4,
+    name: "Sistema de ventas e inventario",
+    type: "Sistema de gestión",
+    platforms: ["Web"],
+    description:
+      "Sistema web desarrollado para gestionar ventas e inventario, permitiendo controlar productos, stock, movimientos y consultar información de las operaciones del negocio.",
+    images: [
+      `${BASE_URL}images/piyapima1.png`,
+  `${BASE_URL}images/piyapima2.png`,
+  `${BASE_URL}images/piyapima3.png`,
+  `${BASE_URL}images/piyapima4.png`,
+  `${BASE_URL}images/piyapima5.png`,
+    ],
+  },
 ];
 export default projects;

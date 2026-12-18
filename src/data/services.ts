@@ -35,4 +35,10 @@ export const services: Service[] = [
     description:
       "Soluciones eléctricas adaptadas a las necesidades de cada proyecto, abarcando instalación, mantenimiento y diagnóstico.",
   },
+    {
+    id: "ventas-inventario",
+    title: "Sistemas de Ventas e Inventario",
+    description:
+      "Desarrollo de sistemas web para gestionar ventas, productos, inventario, stock y operaciones del negocio.",
+  },
 ];
